@@ -1,0 +1,2 @@
+# yAma
+your journal:)
